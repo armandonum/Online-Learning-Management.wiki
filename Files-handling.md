@@ -171,5 +171,7 @@ using System.Text;
 ``` 
 
 
+[examples](https://github.com/armandonum/FileHandlingIn_C-)
+
 
 
