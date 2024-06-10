@@ -169,7 +169,7 @@ using System.Text;
     }
 }
 ``` 
-
+You use it to Read and Write Bytes: FileStream allows reading and writing of individual bytes, which is useful for manipulating binary files or working with data at a very detailed level
 
 [examples](https://github.com/armandonum/FileHandlingIn_C-)
 
